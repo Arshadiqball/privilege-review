@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "select",
+    "insert",
+    "update"
+  ],
+  "used": [
+    "select",
+    "insert"
+  ]
+}
